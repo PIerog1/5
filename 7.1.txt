@@ -1,0 +1,5 @@
+1. string- przechowuje tekst , int- liczba całkowita , double- licznba całkowita z liczba dziesiętna (ze po przecinku) , bool- no ze logiczne prawda fałsz , decimal- cos jak double tylko bardziej pro
+2. odejmowanie, mnożenie, dzielenie
+3.Ilość produktow w aplikacji
+4.prawda bo jest ustawiona na 4.7
+5. no bo decimal jest bardziej precyzyjne niż double(chyba)
